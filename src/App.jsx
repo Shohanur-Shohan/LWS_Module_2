@@ -1,5 +1,5 @@
 import "./App.css";
-import Counter from "./components/Counter";
+// import Counter from "./components/Counter";
 import HooksCounter from "./components/HooksCounter";
 
 function App() {
@@ -10,8 +10,8 @@ function App() {
       </h1>
 
       <div className="max-w-md mx-auto mt-10 space-y-5">
-        <HooksCounter id={10} />
-        <Counter />
+        {/* <Counter /> */}
+        <HooksCounter />
       </div>
     </div>
   );
