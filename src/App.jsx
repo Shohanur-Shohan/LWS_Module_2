@@ -1,4 +1,5 @@
 import "./App.css";
+import DynamicHooksCounter from "./components/DynamicHooksCounter";
 // import Counter from "./components/Counter";
 import HooksCounter from "./components/HooksCounter";
 
@@ -12,6 +13,8 @@ function App() {
       <div className="max-w-md mx-auto mt-10 space-y-5">
         {/* <Counter /> */}
         <HooksCounter />
+        <DynamicHooksCounter />
+        <DynamicHooksCounter />
       </div>
     </div>
   );

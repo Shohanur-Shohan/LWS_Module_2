@@ -2,15 +2,15 @@ import { decrement, increment } from "../redux/counter/actions";
 import { useSelector, useDispatch } from "react-redux";
 
 function HooksCounter() {
-  const count = useSelector((state) => state.value);
+  const count = useSelector((state) => state.counter.value);
   const dispatch = useDispatch();
 
-  const incrementHandler = (value) => {
-    dispatch(increment(value));
+  const incrementHandler = () => {
+    dispatch(increment());
   };
 
-  const decrementHandler = (value) => {
-    dispatch(decrement(value));
+  const decrementHandler = () => {
+    dispatch(decrement());
   };
 
   return (
@@ -19,15 +19,15 @@ function HooksCounter() {
       <div className="flex space-x-3">
         <button
           className="bg-indigo-400 text-white px-3 py-2 rounded shadow"
-          //   onClick={increment}
-          onClick={() => incrementHandler(1)}
+          onClick={incrementHandler}
+          // onClick={() => incrementHandler(5)}
         >
           Increment
         </button>
         <button
           className="bg-red-500 text-white px-3 py-2 rounded shadow"
-          //   onClick={decrement}
-          onClick={() => decrementHandler(1)}
+          onClick={decrementHandler}
+          // onClick={() => decrementHandler(2)}
         >
           Decrement
         </button>
