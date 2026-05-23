@@ -1,6 +1,8 @@
-import { createStore } from "redux";
+import { createStore, applyMiddleware } from "redux";
 import rootReducer from "./rootReducer";
 
-const store = createStore(rootReducer);
+//create our first middleware
+const myLogger = 10;
+const store = createStore(rootReducer, applyMiddleware(myLogger));
 
 export default store;
