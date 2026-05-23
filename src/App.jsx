@@ -2,6 +2,7 @@ import "./App.css";
 import DynamicHooksCounter from "./components/DynamicHooksCounter";
 // import Counter from "./components/Counter";
 import HooksCounter from "./components/HooksCounter";
+import VariableCounter from "./components/VariableCounter";
 
 function App() {
   return (
@@ -14,7 +15,8 @@ function App() {
         {/* <Counter /> */}
         <HooksCounter />
         <DynamicHooksCounter />
-        <DynamicHooksCounter />
+        <VariableCounter />
+        <VariableCounter dynamic />
       </div>
     </div>
   );
